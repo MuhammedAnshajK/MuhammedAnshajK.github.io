@@ -2,7 +2,7 @@
 
 Live site: **https://muhammedanshajk.github.io**
 
-A portfolio of finance projects built with Excel, Python and Power BI.
+Personal profile site of a Chartered Accountant (FP&A, financial reporting, audit): work stories by employer, industry experience, rated skills, credentials, and a portfolio of finance projects built with Excel, Python and Power BI.
 
 ## Projects
 
@@ -20,9 +20,7 @@ A portfolio of finance projects built with Excel, Python and Power BI.
 
 ## Updating the site
 
-All project cards live in the `projects` list near the bottom of `index.html`.
-To publish a project, add its repository URL to `repo` (and a Power BI / NovyPro link to `demo` if it has one).
-Cards with no links show "Coming soon".
+Everything lives in `index.html`. The figures, stories (`cases`), industries (`ind`), skills (`lv`) and project cards (`proj`) are plain JavaScript arrays near the bottom of the file; edit them and the page re-renders. The photo and CV are in `assets/`.
 
 ## Tech
 
