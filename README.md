@@ -17,6 +17,7 @@ Personal profile site of a Chartered Accountant (FP&A, financial reporting, audi
 | Automation | [Month-End Close Automation](https://github.com/MuhammedAnshajK/month-end-close-automation) | Python, pandas | Done |
 | Dashboards | [Sales & Revenue Dashboard](https://github.com/MuhammedAnshajK/finance-kpi-dashboard) ([live](https://muhammedanshajk.github.io/kpi-dashboard/)) | Power BI, DAX, JavaScript | Done |
 | Dashboards | [Two-Way Google Sheets Dashboard](https://github.com/MuhammedAnshajK/google-sheets-dashboard) ([live](https://docs.google.com/spreadsheets/d/1bd9iQBiJCzf7vKXI9eyxOX23M9I11TK02naOv24R3XA/edit?usp=sharing)) | Google Sheets, Apps Script | Done |
+| Financing | [Investor and Lender Decks: Six Industries](https://github.com/MuhammedAnshajK/investor-lender-decks) | PowerPoint, Excel, Python | Done |
 
 ## Updating the site
 
